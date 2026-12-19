@@ -127,7 +127,7 @@ Chưa xác minh quá trình biên dịch và nạp firmware trong lần chuẩn 
 
 | Thành viên | MSSV | Vai trò | Nhiệm vụ |
 |---|---|---|---|
-| **Trịnh Minh Duy** · [GitHub](https://github.com/minhduy13426) | 23520393 | Thành viên | Web Server (Django), HTTP API, Dashboard, SQLite, tích hợp TCP với Farmserver, xử lý lỗi và kiểm thử API |
+| Trịnh Minh Duy | 23520393 | Thành viên | Web Server (Django), HTTP API, Dashboard, SQLite, tích hợp TCP với Farmserver, xử lý lỗi và kiểm thử API |
 | Trần Gia Huy | 23520646 | Thành viên | Thư viện cảm biến AHT20, SMS-V2 và đóng gói dữ liệu; slide, báo cáo |
 | Nguyễn Quang Khải | 23520676 | Thành viên | Thư viện TFT LCD, hiển thị thông số và trạng thái; slide, báo cáo, video demo |
 | Trần Minh Khải | 23520679 | Cố vấn | NRF24L01, ESP-01, protocol, Webserver, logic điều khiển và tích hợp; slide, báo cáo, demo |
